@@ -1,13 +1,13 @@
 # EvalOps benchmark: support-qa
 
-- Run: `evalops-2026-11-16-d34c4f66`
-- Generated: 2026-11-16T15:18:56Z
+- Run: `evalops-2026-11-23-d34c4f66`
+- Generated: 2026-11-23T17:45:03Z
 - Gate verdict: **PASS**
 
 # EvalOps Comparison Report
 
-- Base run: `run_20261116T151856742127_ffffb3`
-- Candidate run: `run_20261116T151856794796_f36848`
+- Base run: `run_20261123T174503415619_e09a3c`
+- Candidate run: `run_20261123T174503471623_1db583`
 - Average score delta: `+0.667`
 - Pass-rate delta: `+1.000`
 - Regressions: `0`
